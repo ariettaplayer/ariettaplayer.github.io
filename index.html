@@ -1,0 +1,198 @@
+<!doctype html>
+<!-- SPDX-FileCopyrightText: 2026 Arietta contributors
+     SPDX-License-Identifier: GPL-3.0-or-later
+     Made by tools/website.py from website/index.html: change those, not the page itself. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arietta: a music player that plays your music untouched</title>
+<meta name="description" content="A free music player for Linux and Windows. It plays everything from MP3 to hi-res and DSD exactly as the file has it, and shows you what happens to the sound on its way to your speakers.">
+<link rel="canonical" href="https://ariettaplayer.github.io/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arietta: your music, untouched">
+<meta property="og:description" content="A free music player for Linux and Windows: bit-perfect playback from MP3 to hi-res and DSD, with proof.">
+<meta property="og:url" content="https://ariettaplayer.github.io/">
+<meta property="og:image" content="https://ariettaplayer.github.io/screenshots/now.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#131316">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+	<div class="wrap">
+		<a class="logo" href="./"><img src="logo.svg" alt="Arietta" width="190" height="29"></a>
+		<nav aria-label="On this page">
+			<a href="#what">What it does</a>
+			<a href="#pictures">Pictures</a>
+			<a href="#download">Download</a>
+			<a href="https://github.com/ariettaplayer/arietta">Source code</a>
+		</nav>
+	</div>
+</header>
+
+<main>
+<div class="hero">
+	<div class="wrap">
+		<h1>Your music, <em>untouched.</em></h1>
+		<p class="lead">Arietta is a music player for <strong>Linux and Windows</strong>. It plays
+		everything from MP3 to hi-res and DSD exactly as the file has it, and shows you what happens
+		to the sound on its way to your speakers.</p>
+		<div class="actions">
+			<a class="button main" href="https://github.com/ariettaplayer/arietta/releases/download/v0.3.0/arietta-0.3.0-windows-setup.exe">Download for Windows<small>installer, 61 MB</small></a>
+			<a class="button" href="#linux">Get it for Linux<small>Flatpak, Debian, Ubuntu</small></a>
+		</div>
+		<p class="version">Version 0.3.0, December 2026 · free and open source · early days: for those who want to try it</p>
+		<figure>
+			<img class="shot" src="screenshots/now.png" width="1280" height="800"
+			     alt="Arietta's window: an album playing, with the way the sound takes from the file to the device, which ends in &quot;bit-perfect to USB DAC&quot;">
+		</figure>
+	</div>
+</div>
+
+<section id="what">
+	<div class="wrap">
+		<h2><span class="label">What it does</span>Made for people who care how their music sounds</h2>
+		<div class="features">
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>Bit-perfect, with proof</h3>
+				<p>With the volume at full and nothing switched on, your DAC gets the file's own
+				samples, bit for bit. The line under the seek bar says "bit-perfect" only when
+				Arietta has checked the whole way to the device; otherwise it names what changes the
+				sound. A self-test plays a pattern through your output and records it back to show it.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>DSD as DSD</h3>
+				<p>DSF, DSDIFF, DST and SACD images go to your DAC as native DSD or as DSD over PCM
+				where it takes them, and through Arietta's own filter as PCM where it does not.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>Plays what you have</h3>
+				<p>FLAC, ALAC, WAV, AIFF, WavPack, APE, MP3, AAC, Ogg, Opus and more. Audio CDs,
+				internet radio, your own Jellyfin or Navidrome server, cue sheets and playlists,
+				tracker modules and the music of game consoles.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>CD rips you can trust</h3>
+				<p>Every track checked against AccurateRip and the CUETools database, read again
+				where they cannot vouch for it, and damage put right from the database's parity
+				where it can be. With a cue sheet and a log.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>Surround for your receiver</h3>
+				<p>Dolby Digital, Dolby Atmos, TrueHD, DTS and DTS-HD go over HDMI as the file has
+				them, for your AV receiver to decode.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>A library that looks after itself</h3>
+				<p>It watches your folders and follows files you move or rename. Smart playlists,
+				ratings, lyrics, listening statistics, classical music by composer and work. It takes
+				over ratings and playlists from your old player, and writes albums as FLAC, Opus,
+				AAC or MP3 for your phone or your car.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>All over the house</h3>
+				<p>Play to network players (UPnP/DLNA), Chromecast and anything with Google Cast,
+				and AirPlay receivers. Control it from your phone's browser.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>Sound to your taste</h3>
+				<p>Equal loudness, an equaliser that reads AutoEq profiles, crossfeed for headphones,
+				room correction, upsampling, PCM made into DSD, speed and pitch, crossfades and
+				karaoke. All off until you switch them on, and always named under the seek bar.</p>
+			</article>
+			<article>
+				<span class="mark" aria-hidden="true"></span>
+				<h3>At home on your desktop</h3>
+				<p>Media keys, notifications, a mini player, and the whole app by keyboard alone or
+				with a screen reader. In English and German.</p>
+			</article>
+		</div>
+	</div>
+</section>
+
+<section id="pictures">
+	<div class="wrap">
+		<h2><span class="label">Pictures</span>Your albums, every track, and the way the sound takes</h2>
+		<div class="pictures">
+			<figure>
+				<img class="shot" src="screenshots/albums.png" width="1280" height="800" loading="lazy"
+				     alt="Arietta's albums page: a grid of album covers with choices above it">
+				<figcaption>The albums, narrowed by kind of file, channels, genre or decade.</figcaption>
+			</figure>
+			<figure>
+				<img class="shot" src="screenshots/tracks.png" width="1280" height="800" loading="lazy"
+				     alt="Arietta's tracks page: every track as a table with title, artist, album, year, length and kind">
+				<figcaption>Every track as a table, sorted any way you like.</figcaption>
+			</figure>
+		</div>
+	</div>
+</section>
+
+<section class="privacy">
+	<div class="wrap">
+		<h2><span class="label">Privacy</span>No account. No telemetry.</h2>
+		<p>Arietta goes online only when you do something that needs it: <strong>looking up an
+		album or a CD, checking a rip, playing the radio, finding a song's words, or playing from
+		your own server.</strong> Nothing else leaves your computer.</p>
+	</div>
+</section>
+
+<section id="download">
+	<div class="wrap">
+		<h2><span class="label">Download</span>Arietta 0.3.0</h2>
+		<div class="download">
+			<div class="box" id="windows">
+				<h3>Windows</h3>
+				<p class="for">Windows 10 (version 1903 or later) and 11, 64-bit</p>
+				<a class="button main" href="https://github.com/ariettaplayer/arietta/releases/download/v0.3.0/arietta-0.3.0-windows-setup.exe">Installer<small>61 MB</small></a>
+				<p>Or <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.3.0/arietta-0.3.0-windows.zip">as a folder in a zip</a> (83 MB) that runs where you unpack it.</p>
+				<p class="note">It installs for you alone, no administrator needed. It is not signed
+				yet, so Windows warns you about it: click "More info", then "Run anyway".</p>
+			</div>
+			<div class="box" id="linux">
+				<h3>Linux</h3>
+				<p class="for">Any distribution with PipeWire (or plain ALSA)</p>
+				<span class="label">With updates, as a Flatpak</span>
+				<pre>flatpak install --user https://ariettaplayer.github.io/flatpak/io.github.ariettaplayer.Arietta.flatpakref</pre>
+				<span class="label">Or as a package</span>
+				<ul>
+					<li><a href="https://github.com/ariettaplayer/arietta/releases/download/v0.3.0/arietta_0.3.0_debian13_amd64.deb">Debian 13</a> (5 MB) or <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.3.0/arietta_0.3.0_ubuntu26.04_amd64.deb">Ubuntu 26.04</a> (6 MB): <code>sudo apt install ./FILE.deb</code></li>
+					<li>Arch Linux: in the AUR soon</li>
+					<li>Anywhere else: <a href="https://github.com/ariettaplayer/arietta#install">build it from the source</a></li>
+				</ul>
+			</div>
+		</div>
+		<p class="note" style="margin-top:1.5rem">What is new: <a href="https://github.com/ariettaplayer/arietta/releases/tag/v0.3.0">the release notes</a>.
+		Something wrong with your sound? Arietta writes a report about your output (Settings,
+		Output): <a href="https://github.com/ariettaplayer/arietta/issues">tell us, with it</a>.</p>
+	</div>
+</section>
+</main>
+
+<footer>
+	<div class="wrap">
+		<p>Arietta is free software under the <a href="https://github.com/ariettaplayer/arietta/blob/main/LICENSE">GNU General Public
+		License, version 3 or later</a>. Its logo and icons are under CC BY-SA 4.0, the Arietta Sans
+		typeface under the SIL Open Font License 1.1. <a href="https://github.com/ariettaplayer/arietta">Source code on GitHub</a>.</p>
+		<p>SACD, Super Audio CD, DSD and Direct Stream Digital are trademarks of Sony Corporation
+		and/or Koninklijke Philips N.V. Dolby, Dolby Atmos and DTS are trademarks of their owners, as
+		are Google Cast, Chromecast, AirPlay and other format and product names. Arietta is
+		independent, not affiliated with or endorsed by any of them, and uses the names only to say
+		what it plays. The pictures show a made-up collection.</p>
+	</div>
+</footer>
+</body>
+</html>

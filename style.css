@@ -1,0 +1,123 @@
+/* SPDX-FileCopyrightText: 2026 Arietta contributors
+   SPDX-License-Identifier: GPL-3.0-or-later
+
+   Arietta's website: the app's own look (night, paper, signal red, sharp corners, Arietta Sans). */
+
+@font-face { font-family: "Arietta Sans"; font-weight: 300; font-display: swap; src: url("fonts/AriettaSans-Light.woff2") format("woff2"); }
+@font-face { font-family: "Arietta Sans"; font-weight: 400; font-display: swap; src: url("fonts/AriettaSans-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Arietta Sans"; font-weight: 700; font-display: swap; src: url("fonts/AriettaSans-Bold.woff2") format("woff2"); }
+
+:root {
+	--night: #131316;
+	--panel: #1B1B20;
+	--raised: #24242B;
+	--line: #2E2E36;
+	--paper: #F3EFE7;
+	--dim: #A8A49C;
+	--signal: #FF5A36;
+	--face: "Arietta Sans", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+	margin: 0;
+	background: var(--night);
+	color: var(--paper);
+	font: 400 1.0625rem/1.6 var(--face);
+	-webkit-font-smoothing: antialiased;
+}
+a { color: var(--paper); text-decoration-color: var(--signal); text-underline-offset: 0.2em; }
+a:hover { color: var(--signal); }
+a:focus-visible, .button:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+img { max-width: 100%; height: auto; display: block; }
+code, pre { font-family: ui-monospace, "DejaVu Sans Mono", Consolas, monospace; font-size: 0.92em; }
+pre {
+	background: var(--panel);
+	border-left: 3px solid var(--signal);
+	padding: 0.9em 1.1em;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	margin: 0.6em 0 1em;
+}
+
+.wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+
+/* The head of the page */
+header.top { border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: 1.1rem; }
+header.top .logo img { width: 9.5rem; }
+header.top nav { display: flex; gap: 1.6rem; flex-wrap: wrap; }
+header.top nav a { text-decoration: none; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem; color: var(--dim); }
+header.top nav a:hover { color: var(--paper); }
+
+/* The first view */
+.hero { padding: 4.5rem 0 3rem; }
+.hero h1 { font-weight: 300; font-size: clamp(2.4rem, 5.5vw, 4.2rem); line-height: 1.1; margin: 0 0 1.2rem; letter-spacing: -0.01em; }
+.hero h1 em { font-style: normal; color: var(--signal); }
+.hero p.lead { font-size: 1.25rem; color: var(--dim); max-width: 44rem; margin: 0 0 2rem; }
+.hero p.lead strong { color: var(--paper); font-weight: 400; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }
+.button {
+	display: inline-block;
+	padding: 0.85em 1.5em;
+	text-decoration: none;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+	font-size: 0.85rem;
+	font-weight: 700;
+	border: 1px solid var(--line);
+	color: var(--paper);
+	background: var(--panel);
+}
+.button:hover { border-color: var(--paper); color: var(--paper); }
+.button.main { background: var(--signal); border-color: var(--signal); color: var(--night); }
+.button.main:hover { background: var(--paper); border-color: var(--paper); color: var(--night); }
+.button small { display: block; font-weight: 400; letter-spacing: 0.04em; text-transform: none; font-size: 0.8rem; opacity: 0.85; }
+.version { margin-top: 1.4rem; color: var(--dim); font-size: 0.9rem; }
+
+.shot { margin: 1rem 0 0; border: 1px solid var(--line); }
+figure { margin: 0; }
+figcaption { color: var(--dim); font-size: 0.9rem; padding-top: 0.6rem; }
+
+/* Sections */
+section { padding: 4rem 0; border-top: 1px solid var(--line); }
+h2 { font-weight: 300; font-size: 2.1rem; line-height: 1.25; margin: 0 0 2rem; }
+h2 .label, .label { display: block; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; font-weight: 400; color: var(--signal); margin-bottom: 0.6rem; }
+h3 { font-weight: 700; font-size: 1.05rem; margin: 0 0 0.5rem; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1px; padding: 1px; }
+.features article { outline: 1px solid var(--line); padding: 1.6rem 1.5rem; }
+.features article p { margin: 0; color: var(--dim); }
+.features article .mark { display: block; width: 1.3rem; height: 0.55rem; margin-bottom: 1rem;
+	background: linear-gradient(var(--signal) 0 35%, transparent 35% 65%, var(--signal) 65%); }
+
+.pictures { display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1.5rem; }
+
+.privacy p { max-width: 48rem; color: var(--dim); font-size: 1.15rem; margin: 0; }
+.privacy p strong { color: var(--paper); font-weight: 400; }
+
+.download { display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1.5rem; }
+.download .box { background: var(--panel); padding: 1.8rem 1.6rem; }
+.download .box h3 { font-size: 1.4rem; font-weight: 300; margin-bottom: 0.3rem; }
+.download .box .for { color: var(--dim); font-size: 0.92rem; margin: 0 0 1.3rem; }
+.download .box p { margin: 0.9rem 0 0; }
+.download .note { color: var(--dim); font-size: 0.92rem; }
+.download ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+.download li { margin: 0.3rem 0; }
+
+footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3.5rem; color: var(--dim); font-size: 0.85rem; }
+footer p { margin: 0 0 0.8rem; max-width: 60rem; }
+footer a { color: var(--dim); }
+
+@media (max-width: 40rem) {
+	header.top .wrap { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+	header.top nav { gap: 0.4rem 1.1rem; }
+	header.top nav a { font-size: 0.75rem; }
+	h2 { font-size: 1.75rem; }
+	.hero { padding-top: 2.5rem; }
+	section { padding: 3rem 0; }
+	.pictures, .download { grid-template-columns: 1fr; }
+	.features { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
