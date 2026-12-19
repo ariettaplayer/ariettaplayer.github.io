@@ -92,6 +92,11 @@ h3 { font-weight: 700; font-size: 1.05rem; margin: 0 0 0.5rem; }
 .features article .mark { display: block; width: 1.3rem; height: 0.55rem; margin-bottom: 1rem;
 	background: linear-gradient(var(--signal) 0 35%, transparent 35% 65%, var(--signal) 65%); }
 
+.details { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: 1.8rem 2.5rem; margin: 0 0 2rem; }
+.details dt { font-weight: 700; margin: 0 0 0.35rem; padding-top: 0.8rem; border-top: 1px solid var(--line); }
+.details dd { margin: 0; color: var(--dim); }
+.more { color: var(--dim); }
+
 .pictures { display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1.5rem; }
 
 .privacy p { max-width: 48rem; color: var(--dim); font-size: 1.15rem; margin: 0; }
@@ -118,6 +123,6 @@ footer a { color: var(--dim); }
 	.hero { padding-top: 2.5rem; }
 	section { padding: 3rem 0; }
 	.pictures, .download { grid-template-columns: 1fr; }
-	.features { grid-template-columns: 1fr; }
+	.features, .details { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
