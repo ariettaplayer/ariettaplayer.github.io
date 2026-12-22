@@ -77,6 +77,9 @@ header.top nav a:hover { color: var(--paper); }
 .version { margin-top: 1.4rem; color: var(--dim); font-size: 0.9rem; }
 
 .shot { margin: 1rem 0 0; border: 1px solid var(--line); }
+video.shot { display: block; width: 100%; height: auto; background: var(--night); }
+#see .lead { color: var(--dim); max-width: 44rem; margin: -1rem 0 1.6rem; }
+.caption { color: var(--dim); font-size: 0.9rem; margin: 0.6rem 0 0; }
 figure { margin: 0; }
 figcaption { color: var(--dim); font-size: 0.9rem; padding-top: 0.6rem; }
 
