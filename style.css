@@ -104,6 +104,24 @@ h3 { font-weight: 700; font-size: 1.05rem; margin: 0 0 0.5rem; }
 .privacy p { max-width: 48rem; color: var(--dim); font-size: 1.15rem; margin: 0; }
 .privacy p strong { color: var(--paper); font-weight: 400; }
 
+/* The privacy policy: a page to read. */
+.policy .hero { padding-bottom: 1.5rem; }
+.policy .wrap > p, .policy ul { max-width: 48rem; color: var(--dim); }
+.policy .wrap > p { margin: 0 0 1rem; }
+.policy .hero p.version { margin-bottom: 0; }
+.policy section { padding: 2.6rem 0; }
+.policy h2 { font-size: 1.7rem; margin-bottom: 1.1rem; }
+.policy ul { margin: 0 0 1.1rem; padding-left: 1.2rem; }
+.policy li { margin: 0.55rem 0; }
+.policy strong { color: var(--paper); font-weight: 400; }
+.policy .table { overflow-x: auto; margin: 1.4rem 0 1.6rem; }
+.policy table { border-collapse: collapse; width: 100%; min-width: 40rem; font-size: 1rem; }
+.policy th { text-align: left; font-weight: 400; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--signal); }
+.policy th, .policy td { padding: 0.8rem 1.4rem 0.8rem 0; vertical-align: top; border-bottom: 1px solid var(--line); }
+.policy td { color: var(--dim); }
+.policy td:first-child { color: var(--paper); width: 34%; }
+.policy td:nth-child(2) { width: 28%; }
+
 .download { display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1.5rem; }
 .download .box { background: var(--panel); padding: 1.8rem 1.6rem; }
 .download .box h3 { font-size: 1.4rem; font-weight: 300; margin-bottom: 0.3rem; }
@@ -128,5 +146,13 @@ footer a { color: var(--dim); }
 	section { padding: 3rem 0; }
 	.pictures, .download { grid-template-columns: 1fr; }
 	.features, .details { grid-template-columns: 1fr; }
+	/* A table of three columns as a list: what one does, then who is asked and what they get. */
+	.policy table { min-width: 0; }
+	.policy table, .policy tbody, .policy tr, .policy td { display: block; }
+	.policy thead { display: none; }
+	.policy tr { border-bottom: 1px solid var(--line); padding: 1rem 0; }
+	.policy td, .policy td:first-child, .policy td:nth-child(2) { width: auto; border: 0; padding: 0 0 0.35rem; }
+	.policy td:nth-child(2)::before { content: "Asked: "; color: var(--signal); }
+	.policy td:nth-child(3)::before { content: "They get: "; color: var(--signal); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

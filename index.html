@@ -48,10 +48,10 @@
 		<p class="lead">Arietta is a music player for <strong>Linux and Windows</strong>. Play everything
 		from MP3 to hi-res and DSD, and see what happens to the sound on its way to your speakers.</p>
 		<div class="actions">
-			<a class="button main" href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/arietta-0.6.3-windows-setup.exe">Download for Windows<small>installer, 65 MB</small></a>
+			<a class="button main" href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/arietta-0.6.4-windows-setup.exe">Download for Windows<small>installer, 66 MB</small></a>
 			<a class="button" href="#linux">Get it for Linux<small>Flatpak, Debian, Ubuntu</small></a>
 		</div>
-		<p class="version">Version 0.6.3, December 2026 · free and open source · early days: for those who want to try it</p>
+		<p class="version">Version 0.6.4, December 2026 · free and open source · early days: for those who want to try it</p>
 		<figure>
 			<img class="shot" src="screenshots/now.png" width="1280" height="800"
 			     alt="Arietta's window: an album playing, with the way the sound takes from the file to the device, which ends in &quot;bit-perfect to USB DAC&quot;">
@@ -86,14 +86,15 @@
 			</article>
 			<article>
 				<span class="mark" aria-hidden="true"></span>
-				<h3>DSD as DSD</h3>
-				<p>DSF, DSDIFF, DST and SACD images go to your DAC as native DSD or as DSD over PCM
-				where it takes them, and through Arietta's own filter as PCM where it does not.</p>
+				<h3>SACD images and DSD</h3>
+				<p>Open an SACD image like any other album, no extras needed. SACD images, DSF, DSDIFF
+				and DST go to your DAC as native DSD or as DSD over PCM where it takes them, and
+				through Arietta's own filter as PCM where it does not.</p>
 			</article>
 			<article>
 				<span class="mark" aria-hidden="true"></span>
 				<h3>Plays what you have</h3>
-				<p>FLAC, ALAC, WAV, AIFF, WavPack, APE, MP3, AAC, Ogg, Opus and more. Audio CDs,
+				<p>FLAC, ALAC, WAV, AIFF, WavPack, APE, MP3, AAC, Ogg, Opus and more, gapless. Audio CDs,
 				internet radio, your own Jellyfin or Navidrome server, cue sheets and playlists,
 				tracker modules and the music of game consoles.</p>
 			</article>
@@ -106,7 +107,7 @@
 				<span class="mark" aria-hidden="true"></span>
 				<h3>Surround for your receiver</h3>
 				<p>Dolby Digital, Dolby Atmos, TrueHD, DTS and DTS-HD go over HDMI as the file has
-				them, where your output and receiver support passthrough.</p>
+				them, on Linux, where your output and receiver support passthrough.</p>
 			</article>
 			<article>
 				<span class="mark" aria-hidden="true"></span>
@@ -235,19 +236,19 @@
 		album or a CD, checking a rip, playing the radio, finding a song's words, or playing from
 		your own server.</strong> You can enable daily update checks. If you connect ListenBrainz
 		or Last.fm, Arietta sends the service track details, including what is playing now.
-		Listens queued while offline are sent later.</p>
+		Listens queued while offline are sent later. <a href="privacy.html">The privacy policy</a> says it service by service.</p>
 	</div>
 </section>
 
 <section id="download">
 	<div class="wrap">
-		<h2><span class="label">Download</span>Arietta 0.6.3</h2>
+		<h2><span class="label">Download</span>Arietta 0.6.4</h2>
 		<div class="download">
 			<div class="box" id="windows">
 				<h3>Windows</h3>
 				<p class="for">Windows 10 (version 1903 or later) and 11, 64-bit</p>
-				<a class="button main" href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/arietta-0.6.3-windows-setup.exe">Installer<small>65 MB</small></a>
-				<p>Or <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/arietta-0.6.3-windows.zip">as a folder in a zip</a> (89 MB) that runs where you unpack it.</p>
+				<a class="button main" href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/arietta-0.6.4-windows-setup.exe">Installer<small>66 MB</small></a>
+				<p>Or <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/arietta-0.6.4-windows.zip">as a folder in a zip</a> (90 MB) that runs where you unpack it.</p>
 				<p class="note">It installs for you alone, no administrator needed. It is not signed
 				yet, so Windows warns you about it: click "More info", then "Run anyway".</p>
 				<p class="note">It plays through Windows' own sound system, shared or exclusive
@@ -261,12 +262,12 @@
 				<pre>flatpak install --user https://ariettaplayer.github.io/flatpak/io.github.ariettaplayer.Arietta.flatpakref</pre>
 				<span class="label">Or as a package</span>
 				<ul>
-					<li><a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/arietta_0.6.3_debian13_amd64.deb">Debian 13</a> (8 MB) or <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/arietta_0.6.3_ubuntu26.04_amd64.deb">Ubuntu 26.04</a> (8 MB): <code>sudo apt install ./FILE.deb</code></li>
+					<li><a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/arietta_0.6.4_debian13_amd64.deb">Debian 13</a> (8 MB) or <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/arietta_0.6.4_ubuntu26.04_amd64.deb">Ubuntu 26.04</a> (9 MB): <code>sudo apt install ./FILE.deb</code></li>
 					<li>Anywhere else: <a href="https://github.com/ariettaplayer/arietta#install">build it from the source</a></li>
 				</ul>
 			</div>
 		</div>
-		<p class="note" style="margin-top:1.5rem">What is new: <a href="https://github.com/ariettaplayer/arietta/releases/tag/v0.6.3">the release notes</a>. To check a download: <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/SHA256SUMS">the files' SHA-256 sums</a>, <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.3/SHA256SUMS.asc">signed</a> with <a href="https://ariettaplayer.github.io/flatpak/arietta.gpg">Arietta's key</a>.
+		<p class="note" style="margin-top:1.5rem">What is new: <a href="https://github.com/ariettaplayer/arietta/releases/tag/v0.6.4">the release notes</a>. To check a download: <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/SHA256SUMS">the files' SHA-256 sums</a>, <a href="https://github.com/ariettaplayer/arietta/releases/download/v0.6.4/SHA256SUMS.asc">signed</a> with <a href="https://ariettaplayer.github.io/flatpak/arietta.gpg">Arietta's key</a>.
 		Something wrong with your sound? Arietta writes a report about your output (Settings,
 		Output): <a href="https://github.com/ariettaplayer/arietta/issues">tell us, with it</a>.</p>
 		<div class="support" id="support">
@@ -287,6 +288,7 @@
 		<a href="https://github.com/ariettaplayer/arietta">Source code on GitHub</a>. News on
 		<a rel="me" href="https://mastodon.social/@aposhtol">Mastodon</a>. Made by one person:
 		<a href="https://liberapay.com/aposhtol/donate">support it on Liberapay</a>.</p>
+		<p><a href="privacy.html">Privacy policy</a></p>
 		<p>ASIO is a registered trademark of Steinberg Media Technologies GmbH.</p>
 		<p>SACD, Super Audio CD, DSD and Direct Stream Digital are trademarks of Sony Corporation
 		and/or Koninklijke Philips N.V. Dolby, Dolby Atmos and DTS are trademarks of their owners, as
